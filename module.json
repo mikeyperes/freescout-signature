@@ -1,0 +1,11 @@
+{
+    "name": "HexawebSignature",
+    "alias": "hexawebsignature",
+    "description": "Per-user HTML email signatures with visual and code editor. Mailbox-level defaults, automatic insertion in reply form, and AI-safe signature preservation.",
+    "version": "1.0.0",
+    "active": 1,
+    "detached": true,
+    "providers": [
+        "Modules\\HexawebSignature\\Providers\\SignatureServiceProvider"
+    ]
+}
